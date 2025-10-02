@@ -1,0 +1,302 @@
+/* basic stylling  new */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(45deg, #0a0a0a, #3a4453);
+}
+
+
+.app {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    width: 100%;
+}
+
+
+.display-screen {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.4rem;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 1.4rem;
+
+}
+
+
+.form-area,
+.counter {
+    background: transparent;
+    border: 1px solid rgb(106, 102, 102);
+    padding: 20px;
+    border-radius: 20px;
+    width: fit-content;
+    margin: 0;
+    box-shadow: 0px 3px 15px rgba(113, 115, 119, 0.5);
+}
+
+
+
+.countdown-display-root {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100%;
+}
+
+
+.form-area {
+    font-size: 15px;
+    font-weight: bold;
+}
+
+
+/* form input and lable stylling  */
+.form-area input {
+    display: block;
+    margin: 15px 0px 15px 0px;
+    padding: 10px;
+    width: 300px;
+    border: none;
+    border-radius: 5px;
+    box-shadow: 0px 3px 15px rgba(255, 255, 255, 0.1);
+    font-size: 19px;
+    background: linear-gradient(45deg, #1d1c1c88, #3a4453c9);
+    color: #d4cbcb;
+    cursor: pointer;
+}
+
+input::placeholder {
+    color: #d4cbcbb4;
+}
+
+label {
+    color: #000000;
+    font-size: 1.19rem;
+    font-weight: 900;
+}
+
+/* button stylling */
+.start-button {
+    text-align: center;
+    border: none;
+    border-radius: 10px;
+    width: 90%;
+    padding: 20px;
+    margin: 15px;
+    background: transparent;
+    color: #fffffff0;
+    font-size: 20px;
+    font-weight: 600;
+    box-shadow: 0px 3px 15px rgba(255, 255, 255, 0.3);
+    cursor: pointer;
+}
+
+.btn {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: #fcfcfc52;
+    /* background: transparent; */
+    color: #e3dede;
+    border: none;
+}
+
+#counter-close {
+    top: 0px;
+    right: 0px;
+    height: 30px;
+    width: 30px;
+    font-size: 2rem;
+}
+
+#counter-reset {
+    bottom: 0;
+    left: auto;
+    right: auto;
+    height: 40px;
+    width: 40px;
+    font-size: 2rem;
+}
+
+button:hover {
+    background-color: rgba(0, 255, 140, 0.553);
+    cursor: pointer;
+}
+
+/* countdown display stylling */
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 300px;
+    height: 350px;
+    padding: 50px 0;
+    background: transparent;
+    row-gap: 40px;
+    position: relative;
+}
+
+/* countdown circular progress bar value stylling */
+li {
+    display: inline-block;
+    font-size: 1.2rem;
+    padding: 2px;
+    list-style-type: none;
+    text-transform: uppercase;
+}
+
+li span {
+    /* display: block; */
+    font-weight: 600;
+    font-size: 2rem;
+    text-align: center;
+}
+
+.progress-value {
+    position: relative;
+    color: #e6ece9;
+}
+
+/*countdown circular progress bar title stylling */
+.text {
+    position: absolute;
+    top: 0;
+    left: 0;
+    font-size: 30px;
+    font-weight: 500;
+    color: #e3dedee7;
+}
+
+
+
+/* circular progress bar rotation stylling */
+.circular-progress {
+    position: relative;
+    height: 230px;
+    width: 230px;
+    background: conic-gradient(#21f685 360deg, #ededed 0deg);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.circular-progress::before {
+    content: "";
+    position: absolute;
+    height: 220px;
+    width: 220px;
+    background: linear-gradient(45deg, #0a0a0a, #3a4453);
+    border-radius: 50%;
+}
+
+
+/* when finished */
+.finished {
+    animation: complete 1s infinite;
+    position: absolute;
+    top: 0;
+    left: 0;
+    font-size: 30px;
+    font-weight: 500;
+    text-align: center;
+}
+
+@keyframes complete {
+    0% {
+        color: rgba(255, 0, 0, 0.554);
+    }
+
+    25% {
+        color: #e3dedee7;
+    }
+
+    50% {
+        color: rgba(255, 0, 0, 0.554);
+    }
+
+    75% {
+        color: #e3dedee7;
+    }
+
+    100% {
+        color: rgba(255, 0, 0, 0.554);
+    }
+}
+
+/* bottom-right floating "+ New" button */
+.open-new-btn {
+    position: fixed;
+    right: 18px;
+    bottom: 18px;
+    z-index: 40;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    border: none;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    background: #21f685;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+    color: #071a16;
+}
+
+/* overlay wrapper fills screen */
+.overlay-form-wrapper {
+    position: fixed;
+    inset: 0;
+    z-index: 50;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.45);
+    backdrop-filter: blur(5px);
+}
+
+/* overlay form card styling (minimally changes your .form-area) */
+.form-area.overlay-form {
+    position: relative;
+    width: fit-content;
+    padding: 20px;
+    border-radius: 12px;
+    background: var(--form-bg, #162420);
+    backdrop-filter: blur(5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    z-index: 60;
+}
+
+/* cancel button for overlay */
+.cancel-overlay-btn {
+    position: absolute;
+    top: 2%;
+    right: 2%;
+    background: transparent;
+    border: 1px solid #fff4;
+    color: #ffffffa4;
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    font-size: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+}
